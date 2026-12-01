@@ -1,0 +1,17 @@
+{
+  "name": "Kajet",
+  "short_name": "Kajet",
+  "description": "Kajet — Twój prywatny sejf wiedzy (Obsidian Self-Hosted + WireGuard)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e1e1e",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

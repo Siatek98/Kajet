@@ -1,0 +1,297 @@
+/* Kajet — Authentic Obsidian CSS Custom Properties + 10 Curated Themes
+   Full compatibility with .obsidian/snippets/*.css (e.g. cockpit.css) */
+
+:root {
+  --font-interface: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --font-text: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --font-monospace: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-text-size: 15px;
+  --radius-xs: 3px;
+  --radius-s: 5px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+
+  --ribbon-width: 44px;
+  --header-height: 40px;
+  --status-bar-height: 26px;
+
+  --interactive-accent: #7f6df2;
+  --interactive-accent-hover: #8f7ef7;
+  --interactive-accent-rgb: 127, 109, 242;
+}
+
+/* ===== 1. Obsidian Classic Dark ===== */
+.theme-dark,
+.theme-obsidian-dark {
+  color-scheme: dark;
+  --background-primary: #1e1e1e;
+  --background-primary-alt: #242424;
+  --background-secondary: #262626;
+  --background-secondary-alt: #1b1b1b;
+  --background-modifier-hover: rgba(255, 255, 255, 0.07);
+  --background-modifier-active-hover: color-mix(in srgb, var(--interactive-accent) 18%, transparent);
+  --background-modifier-border: #333333;
+  --background-modifier-border-hover: #444444;
+  --background-modifier-border-focus: var(--interactive-accent);
+  --background-modifier-form-field: #2a2a2a;
+  --background-modifier-error: #e54d4d;
+  --background-modifier-success: #44cf6e;
+
+  --text-normal: #dadada;
+  --text-muted: #999999;
+  --text-faint: #666666;
+  --text-accent: color-mix(in srgb, var(--interactive-accent) 82%, #ffffff);
+  --text-accent-hover: color-mix(in srgb, var(--interactive-accent) 65%, #ffffff);
+  --text-on-accent: #ffffff;
+  --text-error: #fb464c;
+  --text-warning: #e9973f;
+  --text-success: #44cf6e;
+  --text-selection: color-mix(in srgb, var(--interactive-accent) 32%, transparent);
+
+  --link-color: var(--text-accent);
+  --link-unresolved-color: #8a78b8;
+  --tag-background: color-mix(in srgb, var(--interactive-accent) 16%, transparent);
+  --tag-color: var(--text-accent);
+  --code-background: #242424;
+  --blockquote-border-color: var(--interactive-accent);
+  --hr-color: #363636;
+  --table-header-bg: #262626;
+  --table-row-alt-bg: rgba(255, 255, 255, 0.02);
+  --shadow-popover: 0 12px 36px rgba(0, 0, 0, 0.55);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.14);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== 2. Obsidian Light ===== */
+.theme-light,
+.theme-obsidian-light {
+  color-scheme: light;
+  --background-primary: #ffffff;
+  --background-primary-alt: #fafafa;
+  --background-secondary: #f6f6f6;
+  --background-secondary-alt: #ececec;
+  --background-modifier-hover: rgba(0, 0, 0, 0.06);
+  --background-modifier-active-hover: color-mix(in srgb, var(--interactive-accent) 14%, transparent);
+  --background-modifier-border: #e0e0e0;
+  --background-modifier-border-hover: #cccccc;
+  --background-modifier-border-focus: var(--interactive-accent);
+  --background-modifier-form-field: #ffffff;
+  --background-modifier-error: #e93147;
+  --background-modifier-success: #08b94e;
+
+  --text-normal: #222222;
+  --text-muted: #5c5c5c;
+  --text-faint: #999999;
+  --text-accent: var(--interactive-accent);
+  --text-accent-hover: color-mix(in srgb, var(--interactive-accent) 80%, #000000);
+  --text-on-accent: #ffffff;
+  --text-error: #e93147;
+  --text-warning: #ec7500;
+  --text-success: #08b94e;
+  --text-selection: color-mix(in srgb, var(--interactive-accent) 22%, transparent);
+
+  --link-color: var(--text-accent);
+  --link-unresolved-color: #9e8cc9;
+  --tag-background: color-mix(in srgb, var(--interactive-accent) 12%, transparent);
+  --tag-color: var(--text-accent);
+  --code-background: #f5f5f5;
+  --blockquote-border-color: var(--interactive-accent);
+  --hr-color: #e0e0e0;
+  --table-header-bg: #f4f4f4;
+  --table-row-alt-bg: rgba(0, 0, 0, 0.02);
+  --shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.18);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.16);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.28);
+}
+
+/* ===== 3. Catppuccin Mocha ===== */
+.theme-catppuccin-mocha {
+  --background-primary: #1e1e2e;
+  --background-primary-alt: #242437;
+  --background-secondary: #181825;
+  --background-secondary-alt: #11111b;
+  --background-modifier-border: #313244;
+  --background-modifier-border-hover: #45475a;
+  --background-modifier-form-field: #26263a;
+  --text-normal: #cdd6f4;
+  --text-muted: #a6adc8;
+  --text-faint: #6c7086;
+  --text-on-accent: #11111b;
+  --code-background: #181825;
+  --hr-color: #313244;
+  --table-header-bg: #181825;
+  --link-unresolved-color: #9399b2;
+}
+
+/* ===== 4. Tokyo Night (Omarchy) ===== */
+.theme-tokyo-night {
+  --background-primary: #1a1b26;
+  --background-primary-alt: #1f2335;
+  --background-secondary: #16161e;
+  --background-secondary-alt: #12121a;
+  --background-modifier-border: #292e42;
+  --background-modifier-border-hover: #3b4261;
+  --background-modifier-form-field: #24283b;
+  --text-normal: #c0caf5;
+  --text-muted: #9aa5ce;
+  --text-faint: #565f89;
+  --text-on-accent: #15161e;
+  --code-background: #16161e;
+  --hr-color: #292e42;
+  --table-header-bg: #1f2335;
+  --link-unresolved-color: #737aa2;
+}
+
+/* ===== 5. Nord Frost ===== */
+.theme-nord {
+  --background-primary: #2e3440;
+  --background-primary-alt: #333a47;
+  --background-secondary: #272c36;
+  --background-secondary-alt: #21262e;
+  --background-modifier-border: #3b4252;
+  --background-modifier-border-hover: #4c566a;
+  --background-modifier-form-field: #3b4252;
+  --text-normal: #eceff4;
+  --text-muted: #d8dee9;
+  --text-faint: #7b88a1;
+  --text-on-accent: #2e3440;
+  --code-background: #272c36;
+  --hr-color: #3b4252;
+  --table-header-bg: #3b4252;
+  --link-unresolved-color: #81a1c1;
+}
+
+/* ===== 6. Gruvbox Warm ===== */
+.theme-gruvbox {
+  --background-primary: #282828;
+  --background-primary-alt: #32302f;
+  --background-secondary: #1d2021;
+  --background-secondary-alt: #181a1b;
+  --background-modifier-border: #3c3836;
+  --background-modifier-border-hover: #504945;
+  --background-modifier-form-field: #3c3836;
+  --text-normal: #ebdbb2;
+  --text-muted: #bdae93;
+  --text-faint: #7c6f64;
+  --text-on-accent: #1d2021;
+  --code-background: #1d2021;
+  --hr-color: #3c3836;
+  --table-header-bg: #32302f;
+  --link-unresolved-color: #a89984;
+}
+
+/* ===== 7. Rosé Pine ===== */
+.theme-rose-pine {
+  --background-primary: #191724;
+  --background-primary-alt: #1f1d2e;
+  --background-secondary: #16141f;
+  --background-secondary-alt: #12101a;
+  --background-modifier-border: #2c283e;
+  --background-modifier-border-hover: #403d52;
+  --background-modifier-form-field: #26233a;
+  --text-normal: #e0def4;
+  --text-muted: #908caa;
+  --text-faint: #6e6a86;
+  --text-on-accent: #191724;
+  --code-background: #1f1d2e;
+  --hr-color: #2c283e;
+  --table-header-bg: #1f1d2e;
+  --link-unresolved-color: #908caa;
+}
+
+/* ===== 8. OLED Pitch Black ===== */
+.theme-oled-black {
+  --background-primary: #000000;
+  --background-primary-alt: #0b0b0e;
+  --background-secondary: #08080a;
+  --background-secondary-alt: #000000;
+  --background-modifier-border: #1e1e24;
+  --background-modifier-border-hover: #32323d;
+  --background-modifier-form-field: #121216;
+  --text-normal: #e8e8ed;
+  --text-muted: #9c9ca8;
+  --text-faint: #5f5f6b;
+  --text-on-accent: #09090b;
+  --code-background: #0d0d11;
+  --hr-color: #1f1f27;
+  --table-header-bg: #0f0f14;
+  --link-unresolved-color: #7c7599;
+}
+
+/* ===== 9. Emerald Forest ===== */
+.theme-emerald-forest {
+  --background-primary: #101916;
+  --background-primary-alt: #15221e;
+  --background-secondary: #0c1310;
+  --background-secondary-alt: #080e0c;
+  --background-modifier-border: #20332d;
+  --background-modifier-border-hover: #2d473f;
+  --background-modifier-form-field: #192924;
+  --text-normal: #d8ebe3;
+  --text-muted: #93b5a7;
+  --text-faint: #59786b;
+  --text-on-accent: #071912;
+  --code-background: #0d1613;
+  --hr-color: #20332d;
+  --table-header-bg: #15221e;
+  --link-unresolved-color: #6b9182;
+}
+
+/* ===== 10. Solarized Paper ===== */
+.theme-solarized-paper {
+  --background-primary: #fdf6e3;
+  --background-primary-alt: #f6eedb;
+  --background-secondary: #eee8d5;
+  --background-secondary-alt: #e4decb;
+  --background-modifier-border: #dcd4bf;
+  --background-modifier-border-hover: #c5bca6;
+  --background-modifier-form-field: #fdf6e3;
+  --text-normal: #3f4e52;
+  --text-muted: #657b83;
+  --text-faint: #93a1a1;
+  --text-on-accent: #ffffff;
+  --code-background: #eee8d5;
+  --hr-color: #dcd4bf;
+  --table-header-bg: #eee8d5;
+  --link-unresolved-color: #93a1a1;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--text-selection);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
